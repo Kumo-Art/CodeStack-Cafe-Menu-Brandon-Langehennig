@@ -38,5 +38,19 @@ namespace api.Controllers
 
             return CreatedAtAction(nameof(GetById), new {id = rest.Id}, rest);
         }
+
+        [HttpPut("updaterestaurant/{id}")]
+
+         public async Task<ActionResult<Restaurant>> Update(int id, [FromBody] Restaurant restaurant)
+        {
+            Restaurant? rest = await _services.UpdateAsync(id,restaurant);
+
+            if(rest is null)
+            {
+                return NotFound();
+            }
+
+            return Ok(rest);
+        }
     }
 }

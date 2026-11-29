@@ -8,5 +8,7 @@ namespace api.Services
         Task<Restaurant?> GetByIdAsync(int id);
 
          Task<Restaurant> AddAsync(Restaurant restaurant);
+
+         Task<Restaurant> UpdateAsync(int id, Restaurant restaurant);
     }
 }

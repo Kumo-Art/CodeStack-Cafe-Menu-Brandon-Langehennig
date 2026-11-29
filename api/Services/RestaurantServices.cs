@@ -39,5 +39,26 @@ namespace api.Services
 
             return restaurant;
         }
+
+        public async Task<Restaurant?> UpdateAsync(int id, Restaurant restaurant)
+        {
+            Restaurant? rest = await _repository.GetByIdAsync(id);
+
+            if(rest is null)
+            {
+                return null;
+            }
+
+            rest.Adrress = restaurant.Adrress;
+            rest.Hours = restaurant.Hours;
+            rest.Id = restaurant.Id;
+            rest.Name = restaurant.Name;
+            rest.Phone = restaurant.Phone;
+            rest.TagLine = restaurant.TagLine;
+
+            await _repository.UpdateAsync(rest);
+
+            return rest;
+        }
     }
 }

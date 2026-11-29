@@ -34,9 +34,9 @@
   <header>
     <!-- TODO: address, hours and phone go here (from the API) -->
     <div id="restaurant-info" class="grid grid-cols-3 justify-between text-center">
-    <p>ROOM 101 - MAIN CAMPUS</p>
-    <p>MON-FRI . 8AM-5PM</p>
-    <p>(555) 010-1010</p>
+    <p id="location"></p>
+    <p id="hours"></p>
+    <p id="phone"></p>
     </div>
 
     <!-- TODO: the restaurant name — make it HUGE -->
@@ -44,7 +44,7 @@
     
 
     <!-- TODO: the tagline — italic serif, accent color -->
-    <p id="tagline" class="text-orange-400 font-italic text-4xl m-4 ml-10">fuel your next commit</p>
+    <p id="tagline" class="text-orange-400 font-italic text-4xl m-4 ml-10"></p>
   </header>
 
   <!-- ===== CATEGORY NAV ===== -->
@@ -54,10 +54,10 @@
      <div>
     <ul id="category-nav">
       <div class="grid grid-cols-4 border-4">
-      <li>BOOT UP</li>
-      <li>MAIN FUNCTIONS</li>
-      <li>SWEET SYNTAX</li>
-      <li>FUEL</li>
+      <li id="boot-up"></li>
+      <li id="main-function"></li>
+      <li id="sweet-syntax"></li>
+      <li id="fuel"></li>
       </div>
     </ul>
     </div>
@@ -71,22 +71,22 @@
     <section>
       <h1 class="text-8xl font-bold m-10">BOOT UP</h1>
       <div class="grid grid-cols-3 gap-10">
-      <article>
-        <img src="./images/hello-world-fries.jpg">
+      <article id="article-one">
+        <img id="item-image">
         <div class="grid grid-cols-2">
-        <h1 class="text-2xl font-bold">Hello World Fries</h1>
-        <h2 class="text-end text-rose-900">$5.00</h2>
+        <h1 id="item-head" class="text-2xl font-bold"></h1>
+        <h2 id="item-price" class="text-end text-rose-900"></h2>
         </div>
-        <p>Everyone's first order. Crispy fries, sea salt, garlic aioli.</p>
-        <h3>VEGETARIAN</h3>
+        <p id="item-details"></p>
+        <h3 id="item-tagline"></h3>
       </article>
   
-      <article>
-        <img src="./images/bug-bites.jpg">
-        <h1>Bug Bites</h1>
-        <h2>$8.00</h2>
-        <p>Crispy popcorn chicken you'll want to squash. Hot honey drizzle.</p>
-        <h3>SPICY</h3>
+      <article id="article-two">
+        <img>
+        <h1></h1>
+        <h2></h2>
+        <p></p>
+        <h3></h3>
       </article>
      
       <article>

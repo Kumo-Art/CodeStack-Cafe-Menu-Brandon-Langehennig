@@ -7,5 +7,7 @@ namespace api.Repository
         Task<Restaurant?> GetByIdAsync(int id);
 
         Task<Restaurant> AddAsync(Restaurant restaurant);
+
+        Task UpdateAsync(Restaurant restaurant);
     }
 }

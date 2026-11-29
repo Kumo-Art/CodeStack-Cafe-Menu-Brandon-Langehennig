@@ -24,5 +24,12 @@ namespace api.Repository
         {
             return await _db.Restaurant.FindAsync(id);
         }
+
+        public async Task UpdateAsync(Restaurant restaurant)
+        {
+            _db.Restaurant.Update(restaurant);
+
+            await _db.SaveChangesAsync();
+        }
     }
 }
