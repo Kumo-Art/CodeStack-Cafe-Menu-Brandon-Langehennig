@@ -53,7 +53,7 @@
     <!-- One link per category goes in here (from the API) -->
      <div>
     <ul id="category-nav">
-      <div class="grid grid-cols-4 border-4">
+      <div class="grid grid-cols-4 border-4 ">
       <li id="boot-up"></li>
       <li id="main-function"></li>
       <li id="sweet-syntax"></li>
@@ -69,7 +69,7 @@
     <!--<p id="status">Loading the menu…</p>-->
 
     <section>
-      <h1 class="text-8xl font-bold m-10">BOOT UP</h1>
+      <h1 id="category-one" class="text-8xl font-bold m-10"></h1>
       <div class="grid grid-cols-3 gap-10">
       <article id="article-one">
         <img id="item-image">
@@ -81,107 +81,129 @@
         <h3 id="item-tagline"></h3>
       </article>
   
-      <article id="article-two">
-        <img>
-        <h1></h1>
-        <h2></h2>
-        <p></p>
-        <h3></h3>
+      <article>
+        <img id="bites-image">
+        <div class="grid grid-cols-2">
+        <h1 id="bites-name" class="text-2xl font-bold"></h1>
+        <h2 id="bites-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="bites-details"></p>
+        <h3 id="bites-tag"></h3>
       </article>
      
       <article>
-        <img src="./images/array-of-nachos.jpg">
-        <h1>Array of Nachos</h1>
-        <h2>$9.00</h2>
-        <p>Every index filled: cheese, jalapeños, pico de gallo, crema.</p>
-        <h3>SPICY</h3>
+        <img id="nachos-image">
+        <div class="grid grid-cols-2">
+        <h1 id="nachos-name" class="text-2xl font-bold"></h1>
+        <h2 id="nachos-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="nachos-details"></p>
+        <h3 id="nachos-tag"></h3>
       </article>
       </div>
     </section>
 
     <section>
-      <h1 class="text-8xl font-bold">MAIN FUNCTIONS</h1>
+      <h1 id="category-two" class="text-8xl font-bold"></h1>
       <div class="grid grid-cols-3 gap-10">
       <article>
-        <img src="./images/full-stack-burger.jpg">
-        <h1>Full-Stack Burger</h1>
-        <h2>$14.00</h2>
-        <p>Front end to back end: brioche, two patties, cheddar, lettuce, tomato, stack sauce.</p>
-        <h3>POPULAR</h3>
+        <img id="burger-image">
+        <div class="grid grid-cols-2">
+        <h1 id="burger-name" class="text-2xl font-bold"></h1>
+        <h2 id="burger-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="burger-details"></p>
+        <h3 id="burger-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/recursive-ramen.jpg">
-        <h1>Recursive Ramen</h1>
-        <h2>$13.00</h2>
-        <p>Keeps calling you back. Rich broth, soft egg, scallions, nori.</p>
-        <h3>NEW</h3>
+        <img id="ramen-image">
+        <div class="grid grid-cols-2">
+        <h1 id="ramen-name" class="text-2xl font-bold"></h1>
+        <h2 id="ramen-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="ramen-details"></p>
+        <h3 id="ramen-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/boolean-bowl.jpg">
-        <h1>Boolean Bowl</h1>
-        <h2>$12.00</h2>
-        <p>Healthy? true. Quinoa, roasted sweet potato, chickpeas, avocado, tahini.</p>
-        <h3>VEGAN</h3>
+        <img id="bowl-image">
+        <div class="grid grid-cols-2">
+        <h1 id="bowl-name" class="text-2xl font-bold"></h1>
+        <h2 id="bowl-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="bowl-details"></p>
+        <h3 id="bowl-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/pepperoni-pi.jpg">
-        <h1>Pepperoni Pi</h1>
-        <h2>$15.00</h2>
-        <p>3.14 slices of wood-fired pepperoni pizza, rounded up to a whole pie.</p>
-        <h3>POPULAR</h3>
+        <img id="pizza-image">
+        <div class="grid grid-cols-2">
+        <h1 id="pizza-name" class="text-2xl font-bold"></h1>
+        <h2 id="pizza-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="pizza-details"></p>
+        <h3 id="pizza-tag"></h3>
       </article>
       </div>
     </section>
 
     <section>
-      <h1 class="text-9xl font-bold">SWEET SYNTAX</h1>
+      <h1 id="category-three" class="text-9xl font-bold"></h1>
       <div class="grid grid-cols-3 gap-10">
       <article>
-        <img src="./images/cookie-session.jpg">
-        <h1>Cookie Session</h1>
-        <h2>$4.00</h2>
-        <p>Stored on a plate, not in your browser. Warm chocolate chip cookies.</p>
-        <h3>VEGETARIAN</h3>
+        <img id="cookie-image">
+        <div class="grid grid-cols-2">
+        <h1 id="cookie-name" class="text-2xl font-bold"></h1>
+        <h2 id="cookie-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="cookie-details"></p>
+        <h3 id="cookie-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/stack-overflow-pancakes.jpg">
-        <h1>Stack Overflow Pancakes</h1>
-        <h2>$10.00</h2>
-        <p>So many pancakes it overflows. Maple syrup, butter, fresh berries.</p>
-        <h3>VEGETARIAN</h3>
+        <img id="cake-image">
+        <div class="grid grid-cols-2">
+        <h1 id="cake-name" class="text-2xl font-bold"></h1>
+        <h2 id="cake-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="cake-details"></p>
+        <h3 id="cake-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/infinite-loops.jpg">
-        <h1>Infinite Loops</h1>
-        <h2>$6.00</h2>
-        <p>Glazed mini donuts. Once you start, you can't break out.</p>
-        <h3>VEGETARIAN</h3>
+        <img id="loops-image">
+        <div class="grid grid-cols-2">
+        <h1 id="loops-name" class="text-2xl font-bold"></h1>
+        <h2 id="loops-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="loops-details"></p>
+        <h3 id="loops-tag"></h3>
       </article>
       </div>
     </section>
 
     <section>
-      <h1 class="text-9xl font-bold">FUEL</h1>
+      <h1 id="category-four" class="text-9xl font-bold"></h1>
       <div class="grid grid-cols-2 gap-10">
       <article>
-        <img src="./images/java.jpg">
-        <h1>Java</h1>
-        <h2>$3.00</h2>
-        <p>The original. Hot drip coffee, unlimited refills.</p>
-        <h3>VEGAN</h3>
+        <img id="java-image">
+        <div class="grid grid-cols-2">
+        <h1 id="java-name" class="text-2xl font-bold"></h1>
+        <h2 id="java-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="java-details"></p>
+        <h3 id="java-tag"></h3>
       </article>
 
       <article>
-        <img src="./images/bubble-sort-boba.jpg">
-        <h1>Bubble Sort Boba</h1>
-        <h2>$4.00</h2>
-        <p>Brown sugar milk tea with boba pearls, sorted by hand.</p>
-        <h3>VEGETARIAN</h3>
+        <img id="boba-image">
+        <div class="grid grid-cols-2">
+        <h1 id="boba-name"  class="text-2xl font-bold"></h1>
+        <h2 id="boba-price" class="text-end text-rose-900"></h2>
+        </div>
+        <p id="boba-details"></p>
+        <h3 id="boba-tag"></h3>
       </article>
     </section>
     </div>
@@ -190,8 +212,10 @@
   <!-- ===== FOOTER ===== -->
   <footer>
     <div class="bg-slate-950 p-20">
-    <p id="footer-name" class="text-5xl font-bold text-white">CODESTACK CAFE</p>
-    <p id="footer-info" class="text-white mt-6">ROOM 101 . MAIN CAMPUS . MON-FRI . 8AM-5PM . (555) 010-1010</p>
+    <p id="footer-name" class="text-5xl font-bold text-white"></p>
+    <p id="footer-info" class="text-white mt-6"></p>
+    <p id="footer-hours" class="text-white mt-6"></p>
+    <p id="footer-phone" class="text-white mt-6"></p>
     </div>
   </footer>
 
